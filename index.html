@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sido Muncul – Jamu &amp; Herbal Indonesia</title>
+  <meta name="description" content="Rekreasi halaman utama Sido Muncul dengan HTML dan Tailwind CSS (tugas Final Project Web 1).">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white font-['Montserrat',sans-serif] text-[#3e3e3e] antialiased">
+
+  <!-- Link lewati navigasi untuk pengguna keyboard -->
+  <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-[#e7d420] focus:px-4 focus:py-2 focus:font-semibold focus:text-[#4f240f]">Lewati ke konten utama</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="sticky top-0 z-50 bg-white shadow-[1px_2px_5px_2px_#cacaca]">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4 md:px-6">
+      <a href="#beranda" class="shrink-0 rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#82401a]">
+        <img src="images/logo-sidomuncul.png" alt="Logo Sido Muncul" class="h-10 w-auto md:h-12">
+      </a>
+
+      <!-- Tombol menu (hanya di layar kecil) -->
+      <button id="menu-btn" type="button" aria-controls="menu-utama" aria-expanded="false"
+        class="inline-flex items-center justify-center rounded-md border border-[#ded8d0] p-2 text-[#82401a] hover:bg-[#f6f4f0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#82401a] lg:hidden">
+        <span class="sr-only">Buka menu navigasi</span>
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/></svg>
+      </button>
+
+      <nav id="menu-utama" aria-label="Navigasi utama"
+        class="absolute inset-x-0 top-20 hidden border-t border-[#ded8d0] bg-white shadow-md lg:static lg:block lg:border-0 lg:shadow-none">
+        <ul class="flex flex-col px-4 py-2 text-sm font-semibold uppercase tracking-wide lg:flex-row lg:items-center lg:gap-1 lg:p-0 lg:text-[13px]">
+          <li><a href="#beranda" class="block rounded px-3 py-3 text-[#82401a] hover:bg-[#f6f4f0] hover:text-[#4f240f] focus-visible:outline-2 focus-visible:outline-[#82401a] lg:py-2">Beranda</a></li>
+          <li><a href="#tentang" class="block rounded px-3 py-3 hover:bg-[#f6f4f0] hover:text-[#82401a] focus-visible:outline-2 focus-visible:outline-[#82401a] lg:py-2">Tentang Kami</a></li>
+          <li><a href="#inovasi" class="block rounded px-3 py-3 hover:bg-[#f6f4f0] hover:text-[#82401a] focus-visible:outline-2 focus-visible:outline-[#82401a] lg:py-2">Inovasi</a></li>
+          <li><a href="#produk" class="block rounded px-3 py-3 hover:bg-[#f6f4f0] hover:text-[#82401a] focus-visible:outline-2 focus-visible:outline-[#82401a] lg:py-2">Produk</a></li>
+          <li><a href="#berita" class="block rounded px-3 py-3 hover:bg-[#f6f4f0] hover:text-[#82401a] focus-visible:outline-2 focus-visible:outline-[#82401a] lg:py-2">Berita</a></li>
+          <li><a href="#investor" class="block rounded px-3 py-3 hover:bg-[#f6f4f0] hover:text-[#82401a] focus-visible:outline-2 focus-visible:outline-[#82401a] lg:py-2">Hubungan Investor</a></li>
+          <li><a href="#kontak" class="block rounded px-3 py-3 hover:bg-[#f6f4f0] hover:text-[#82401a] focus-visible:outline-2 focus-visible:outline-[#82401a] lg:py-2">Kontak</a></li>
+          <li class="mt-2 flex items-center gap-1 border-t border-[#ded8d0] px-3 pt-3 pb-1 lg:mt-0 lg:ml-3 lg:border-0 lg:p-0">
+            <span class="rounded bg-[#e7d420] px-2 py-1 text-xs text-[#4f240f]" aria-current="true">ID</span>
+            <span class="px-2 py-1 text-xs text-[#6f6a64]">EN</span>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section id="beranda" class="scroll-mt-20 px-4 py-16">
+      <h1 class="text-3xl font-bold text-[#82401a]">Sido Muncul</h1>
+    </section>
+  </main>
+
+  <script>
+    // Buka/tutup menu navigasi di layar kecil
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu-utama');
+    menuBtn.addEventListener('click', () => {
+      const open = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('hidden');
+    });
+    // Tutup menu setelah link dipilih (di HP)
+    menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      if (window.innerWidth < 1024) {
+        menu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+    }));
+  </script>
+</body>
+</html>
