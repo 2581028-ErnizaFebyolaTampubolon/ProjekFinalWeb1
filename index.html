@@ -50,8 +50,60 @@
   </header>
 
   <main id="konten">
-    <section id="beranda" class="scroll-mt-20 px-4 py-16">
-      <h1 class="text-3xl font-bold text-[#82401a]">Sido Muncul</h1>
+    <!-- ================= HERO / BANNER SLIDER ================= -->
+    <section id="beranda" aria-roledescription="carousel" aria-label="Banner utama Sido Muncul" class="relative scroll-mt-20 overflow-hidden bg-[#f6f4f0]">
+      <div id="slider-track" class="flex transition-transform duration-700 ease-in-out motion-reduce:transition-none">
+
+        <!-- Slide 1 -->
+        <article class="slide w-full shrink-0" aria-roledescription="slide" aria-label="1 dari 3">
+          <div class="mx-auto grid min-h-[560px] max-w-7xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:px-6 lg:min-h-[620px]">
+            <div class="order-2 text-center md:order-1 md:text-left">
+              <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#76ba1b]">Sejak 1951</p>
+              <h1 class="text-4xl font-extrabold leading-tight text-[#82401a] md:text-5xl lg:text-6xl">Jamu &amp; Herbal Asli Indonesia</h1>
+              <p class="mt-5 text-base leading-relaxed text-[#6f6a64] md:text-lg">Menghadirkan kebaikan bahan alami Nusantara untuk menjaga kesehatan keluarga Indonesia dari generasi ke generasi.</p>
+              <a href="#tentang" class="mt-8 inline-block rounded-full bg-[#e7d420] px-7 py-3 font-bold text-[#4f240f] shadow transition hover:bg-[#f8e749] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#82401a]">Kenali Kami</a>
+            </div>
+            <img src="images/hero-herbal.svg" alt="Ilustrasi lumpang jamu dengan jahe, daun, dan jeruk sebagai bahan herbal" class="order-1 mx-auto w-full max-w-xs md:order-2 md:max-w-md lg:max-w-lg">
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="slide w-full shrink-0 bg-[#fff2d2]" aria-roledescription="slide" aria-label="2 dari 3">
+          <div class="mx-auto grid min-h-[560px] max-w-7xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:px-6 lg:min-h-[620px]">
+            <div class="order-2 text-center md:order-1 md:text-left">
+              <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#76ba1b]">Produk Unggulan</p>
+              <h2 class="text-4xl font-extrabold leading-tight text-[#82401a] md:text-5xl lg:text-6xl">Orang Pintar Minum Tolak Angin</h2>
+              <p class="mt-5 text-base leading-relaxed text-[#6f6a64] md:text-lg">Diracik dari jahe, daun mint, madu, dan rempah pilihan untuk membantu menjaga daya tahan tubuh.</p>
+              <a href="#produk" class="mt-8 inline-block rounded-full bg-[#82401a] px-7 py-3 font-bold text-white shadow transition hover:bg-[#4f240f] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#82401a]">Lihat Produk</a>
+            </div>
+            <img src="images/produk.svg" alt="Ilustrasi kemasan sachet produk herbal" class="order-1 mx-auto w-full max-w-[240px] md:order-2 md:max-w-sm">
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="slide w-full shrink-0 bg-[#eef6e3]" aria-roledescription="slide" aria-label="3 dari 3">
+          <div class="mx-auto grid min-h-[560px] max-w-7xl items-center gap-8 px-4 py-12 md:grid-cols-2 md:px-6 lg:min-h-[620px]">
+            <div class="order-2 text-center md:order-1 md:text-left">
+              <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#82401a]">Inovasi</p>
+              <h2 class="text-4xl font-extrabold leading-tight text-[#4f8a12] md:text-5xl lg:text-6xl">Pabrik Jamu Modern Berstandar Farmasi</h2>
+              <p class="mt-5 text-base leading-relaxed text-[#6f6a64] md:text-lg">Diproses dengan standar CPOTB dan CPOB untuk memastikan setiap produk aman, berkualitas, dan konsisten.</p>
+              <a href="#inovasi" class="mt-8 inline-block rounded-full bg-[#76ba1b] px-7 py-3 font-bold text-[#1c1b19] shadow transition hover:bg-[#8fd12f] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f240f]">Pelajari Inovasi</a>
+            </div>
+            <img src="images/pabrik.svg" alt="Ilustrasi pabrik jamu modern di tengah taman hijau" class="order-1 mx-auto w-full max-w-xs md:order-2 md:max-w-md lg:max-w-lg">
+          </div>
+        </article>
+      </div>
+
+      <!-- Kontrol slider -->
+      <button id="prev" type="button" aria-label="Slide sebelumnya" aria-controls="slider-track"
+        class="absolute left-2 top-1/2 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-2xl text-[#82401a] shadow hover:bg-[#e7d420] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#82401a] md:flex">&#8249;</button>
+      <button id="next" type="button" aria-label="Slide berikutnya" aria-controls="slider-track"
+        class="absolute right-2 top-1/2 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-2xl text-[#82401a] shadow hover:bg-[#e7d420] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#82401a] md:flex">&#8250;</button>
+      <div class="absolute inset-x-0 bottom-5 flex justify-center gap-3" role="group" aria-label="Pilih slide">
+        <button type="button" class="dot h-3 w-8 rounded-full bg-[#82401a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f240f]" aria-label="Tampilkan slide 1" aria-current="true"></button>
+        <button type="button" class="dot h-3 w-3 rounded-full bg-[#cacaca] hover:bg-[#afa79f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f240f]" aria-label="Tampilkan slide 2"></button>
+        <button type="button" class="dot h-3 w-3 rounded-full bg-[#cacaca] hover:bg-[#afa79f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f240f]" aria-label="Tampilkan slide 3"></button>
+      </div>
     </section>
   </main>
 
@@ -71,6 +123,54 @@
         menuBtn.setAttribute('aria-expanded', 'false');
       }
     }));
+
+    // Slider banner: tombol prev/next, titik navigasi, dan geser otomatis
+    const track = document.getElementById('slider-track');
+    const slides = track.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    let current = 0;
+
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      track.style.transform = `translateX(-${current * 100}%)`;
+      slides.forEach((slide, i) => {
+        // slide yang tidak terlihat tidak bisa difokus keyboard
+        slide.inert = i !== current;
+        slide.setAttribute('aria-hidden', String(i !== current));
+      });
+      dots.forEach((dot, i) => {
+        const active = i === current;
+        dot.classList.toggle('w-8', active);
+        dot.classList.toggle('w-3', !active);
+        dot.classList.toggle('bg-[#82401a]', active);
+        dot.classList.toggle('bg-[#cacaca]', !active);
+        if (active) dot.setAttribute('aria-current', 'true'); else dot.removeAttribute('aria-current');
+      });
+    }
+
+    document.getElementById('prev').addEventListener('click', () => showSlide(current - 1));
+    document.getElementById('next').addEventListener('click', () => showSlide(current + 1));
+    dots.forEach((dot, i) => dot.addEventListener('click', () => showSlide(i)));
+
+    // Geser otomatis tiap 6 detik, berhenti saat kursor/fokus berada di banner
+    const banner = document.getElementById('beranda');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let paused = false;
+    ['mouseenter', 'focusin'].forEach(e => banner.addEventListener(e, () => paused = true));
+    ['mouseleave', 'focusout'].forEach(e => banner.addEventListener(e, () => paused = false));
+    if (!reduceMotion) setInterval(() => { if (!paused) showSlide(current + 1); }, 6000);
+
+    // Geser dengan sentuhan (swipe) di HP
+    let startX = null;
+    track.addEventListener('touchstart', e => startX = e.touches[0].clientX, { passive: true });
+    track.addEventListener('touchend', e => {
+      if (startX === null) return;
+      const diff = e.changedTouches[0].clientX - startX;
+      if (Math.abs(diff) > 50) showSlide(current + (diff < 0 ? 1 : -1));
+      startX = null;
+    });
+
+    showSlide(0);
   </script>
 </body>
 </html>

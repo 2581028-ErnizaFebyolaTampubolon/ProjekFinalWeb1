@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="t">
+  <title id="t">Ilustrasi pabrik jamu modern di tengah taman hijau</title>
+  <rect width="480" height="320" rx="24" fill="#f6f4f0"/>
+  <circle cx="390" cy="70" r="34" fill="#f8e749"/>
+  <path d="M0 250c80-40 160-40 240-10s160 30 240-10v90H0z" fill="#76ba1b"/>
+  <rect x="80" y="130" width="300" height="120" fill="#ffffff" stroke="#ded8d0" stroke-width="3"/>
+  <path d="M80 130l60-40v40l60-40v40l60-40v40" fill="#e7d420" stroke="#82401a" stroke-width="3"/>
+  <rect x="300" y="60" width="30" height="70" fill="#82401a"/>
+  <g fill="#cfe6ad"><rect x="105" y="160" width="40" height="30" rx="4"/><rect x="165" y="160" width="40" height="30" rx="4"/><rect x="225" y="160" width="40" height="30" rx="4"/><rect x="285" y="160" width="40" height="30" rx="4"/></g>
+  <rect x="200" y="205" width="60" height="45" fill="#4f240f"/>
+  <g fill="#4f8a12"><circle cx="50" cy="235" r="26"/><circle cx="430" cy="230" r="28"/><circle cx="20" cy="250" r="20"/></g>
+</svg>
